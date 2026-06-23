@@ -888,7 +888,7 @@
 <!-- Nav Tabs -->
 <div class="nav-tabs">
   <button class="nav-tab active" onclick="showSection('program')" id="tab-program">📅 Программа</button>
-  <button class="nav-tab" onclick="showSection('map')" id="tab-map">🗺 Площадки</button>
+  
   <button class="nav-tab" onclick="showSection('history')" id="tab-history">📖 История</button>
 </div>
 
@@ -921,46 +921,6 @@
     </div>
 
     <div id="events-list"></div>
-  </div>
-</div>
-
-<!-- MAP SECTION -->
-<div class="section page-wrap" id="section-map">
-  <div class="section-header">
-    <div class="section-title" id="map-title">Площадки</div>
-    <div class="section-sub" id="map-sub">Местность Ус Хатын · Якутск</div>
-  </div>
-  <div class="map-section">
-    <!-- Stylized festival map -->
-    <div class="map-placeholder">
-      <div class="map-visual">
-        <div class="map-zones" id="map-zones">
-          <div class="map-zone main-zone" onclick="highlightVenue(3)">№3<br>Тунах</div>
-          <div class="map-zone" onclick="highlightVenue(1)">№1<br>Арчы</div>
-          <div class="map-zone" onclick="highlightVenue(2)">№2<br>Күнү</div>
-          <div class="map-zone" onclick="highlightVenue(4)">№4<br>Оhуохай</div>
-          <div class="map-zone" onclick="highlightVenue(5)">№5<br>Оҕо</div>
-          <div class="map-zone" onclick="highlightVenue(6)">№6<br>Ырыа</div>
-          <div class="map-zone" onclick="highlightVenue(7)">№7<br>Тойук</div>
-          <div class="map-zone" onclick="highlightVenue(9)">№9<br>Ипподром</div>
-          <div class="map-zone" onclick="highlightVenue(10)">№10<br>Сайылык</div>
-          <div class="map-zone" onclick="highlightVenue(11)">№11<br>Бөҕөс</div>
-          <div class="map-zone" onclick="highlightVenue(12)">№12<br>Симэх</div>
-          <div class="map-zone" onclick="highlightVenue(13)">№13<br>Тыйаатыр</div>
-          <div class="map-zone" onclick="highlightVenue(14)">№14<br>Эдэр</div>
-          <div class="map-zone" onclick="highlightVenue(17)">№17<br>Кудай</div>
-          <div class="map-zone" onclick="highlightVenue(18)">№18<br>Дьүкэ</div>
-          <div class="map-zone" onclick="highlightVenue(20)">№20<br>Кымыс</div>
-        </div>
-      </div>
-      <div style="padding: 10px 14px; background: rgba(0,0,0,0.3);">
-        <div style="font-size:11px; color: rgba(255,255,255,0.4); text-align:center">
-          📍 <span id="map-hint">Нажмите на площадку для подробностей</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="venues-list" id="venues-list"></div>
   </div>
 </div>
 
@@ -1030,10 +990,7 @@
     <span class="icon">📅</span>
     <span class="label" id="nav-prog-lbl">Программа</span>
   </button>
-  <button class="bottom-nav-btn" onclick="showSection('map')" id="nav-map">
-    <span class="icon">🗺</span>
-    <span class="label" id="nav-map-lbl">Площадки</span>
-  </button>
+  
   <button class="bottom-nav-btn" onclick="showSection('history')" id="nav-history">
     <span class="icon">📖</span>
     <span class="label" id="nav-hist-lbl">История</span>
@@ -1215,8 +1172,7 @@ function setLang(l) {
   document.getElementById('hist-title').textContent = t.histTitle;
   document.getElementById('hist-sub').textContent = t.histSub;
   document.getElementById('nav-prog-lbl').textContent = t.navProg;
-  document.getElementById('nav-map-lbl').textContent = t.navMap;
-  document.getElementById('nav-hist-lbl').textContent = t.navHist;
+    document.getElementById('nav-hist-lbl').textContent = t.navHist;
   document.getElementById('cd-d-lbl').textContent = t.cdD;
   document.getElementById('cd-h-lbl').textContent = t.cdH;
   document.getElementById('cd-m-lbl').textContent = t.cdM;
